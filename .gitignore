@@ -1,8 +1,6 @@
 __pycache__/
 .venv/
 iot/
-outputs/
 .streamlit/
 node_modules/
-*.joblib
 *.pyc

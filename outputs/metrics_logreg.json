@@ -1,0 +1,26 @@
+{
+  "model": "logreg",
+  "labels": [
+    "ham",
+    "spam"
+  ],
+  "accuracy": 0.9668161434977578,
+  "precision_macro": 0.981555333998006,
+  "recall_macro": 0.8758389261744967,
+  "f1_macro": 0.9197231416456999,
+  "f1_weighted": 0.964775814377704,
+  "support_per_class": {
+    "ham": 966,
+    "spam": 149
+  },
+  "confusion_matrix": [
+    [
+      966,
+      0
+    ],
+    [
+      37,
+      112
+    ]
+  ]
+}
